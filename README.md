@@ -3,8 +3,8 @@
 </p>
 
 <p align="center">
-  <strong>I build Android apps and Python tools.</strong><br>
-  Lately I’ve been exploring how far I can push a language model on my own Mac.
+  <strong>Fascinated by the mathematics and engineering behind machine intelligence.</strong><br>
+  Lately, I’ve been exploring how far I can push language models on my own machine.
 </p>
 
 <p align="center">
