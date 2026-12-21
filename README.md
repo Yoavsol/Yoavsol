@@ -1,16 +1,19 @@
-## Hi there 👋
+# Yoav Solar
 
-<!--
-**Yoavsol/Yoavsol** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Computer Science @ Tel Aviv University
 
-Here are some ideas to get you started:
+![A Python terminal alongside a neural network](terminal.svg)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Building software at the intersection of AI, automation, and software engineering. Particularly interested in deep learning and large language models.
+
+### Selected project
+
+**[GreenThumb](https://github.com/Yoavsol/GREEN_THUMB)** — Android plant-care application combining multimodal AI assistance, cloud-backed data, and automated care routines.
+
+`Java` · `MVVM` · `Firebase` · `Gemini`
+
+### Working with
+
+`Python` · `Java` · `Git` · `REST APIs` · `Android`
+
+[LinkedIn](https://www.linkedin.com/in/yoavsolar/)
