@@ -1,19 +1,19 @@
-# Yoav Solar
+<p align="center">
+  <a href="art/draw.mjs"><img width="100%" src="art/hero.svg" alt="Yoav Solar · Computer Science at Tel Aviv University. A vintage Mac runs Conway’s Game of Life at sunset."></a>
+</p>
 
-Computer Science @ Tel Aviv University
+<p align="center">
+  <strong>I build Android apps and Python tools.</strong><br>
+  Lately I’ve been exploring how far I can push a language model on my own Mac.
+</p>
 
-![A Python terminal alongside a neural network](terminal.svg)
+<p align="center">
+  <a href="https://github.com/Yoavsol/GREEN_THUMB"><img width="49%" src="art/green.svg" alt="Green Thumb — Ask Gemini about a plant photo and schedule watering. Android, Java and Firebase."></a>
+  <a href="https://github.com/Yoavsol/zoomrec"><img width="49%" src="art/zoom.svg" alt="zoomrec — A Python command-line tool to record Zoom through OBS on macOS and detect lost audio."></a>
+</p>
 
-Building software at the intersection of AI, automation, and software engineering. Particularly interested in deep learning and large language models.
-
-### Selected project
-
-**[GreenThumb](https://github.com/Yoavsol/GREEN_THUMB)** — Android plant-care application combining multimodal AI assistance, cloud-backed data, and automated care routines.
-
-`Java` · `MVVM` · `Firebase` · `Gemini`
-
-### Working with
-
-`Python` · `Java` · `Git` · `REST APIs` · `Android`
-
-[LinkedIn](https://www.linkedin.com/in/yoavsolar/)
+<p align="center">
+  <a href="https://www.linkedin.com/in/yoavsolar/"><strong>LinkedIn ↗</strong></a>
+  &nbsp; · &nbsp;
+  <a href="art/draw.mjs">Behind the pixels ↗</a>
+</p>
