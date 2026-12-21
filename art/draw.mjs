@@ -178,7 +178,7 @@ ${css}}</style><g fill="${mint}">${shapes}</g>`;
       end()
     }
     pixelText(13,20,2.15,plant?'Green Thumb':'zoomrec',accent);
-    const lines=plant?['Ask Gemini about a plant photo.','Schedule its next watering.']:['One command starts OBS, records','Zoom and checks for lost audio.'];
+    const lines=plant?['Know what your plants need.','Get reminded when care is due.']:['Record Zoom with one command.','Keep working on your Mac.'];
     lines.forEach((line,i)=>label(13,62+i*13,9.9,'#f6f1ed',line,-.31));
     rect(13,87,218,.6,plant?'#335159':'#4c405e');
     label(13,103,8.7,accent,plant?'Java  /  Firebase  /  Gemini':'Python  /  macOS  /  WebSocket');
