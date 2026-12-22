@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="art/draw.mjs"><img width="100%" src="https://raw.githubusercontent.com/Yoavsol/Yoavsol/main/art/hero.svg?v=6eba84d" alt="Yoav Solar · Computer Science at TAU. A vintage Mac runs Conway’s Game of Life at sunset."></a>
+  <a href="art/draw.mjs"><img width="100%" src="https://raw.githubusercontent.com/Yoavsol/Yoavsol/81dc7a84c860eafaf87496d547f1548732e374eb/art/hero.svg" alt="Yoav Solar · Computer Science at TAU. A vintage Mac runs Conway’s Game of Life at sunset."></a>
 </p>
 
 <p align="center">
