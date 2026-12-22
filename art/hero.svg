@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1440" height="450" viewBox="0 0 480 150" role="img">
-<title>Yoav Solar · Computer Science at Tel Aviv University · Conway’s Game of Life on a vintage computer</title>
+<title>Yoav Solar · Computer Science at TAU · Conway’s Game of Life on a vintage computer</title>
 <defs><clipPath id="bounds"><rect width="480" height="150" rx="6"/></clipPath></defs>
 <g clip-path="url(#bounds)"><defs>
 <linearGradient id="sky" x2="0" y2="1"><stop stop-color="#161334"/><stop offset=".4" stop-color="#492962"/><stop offset=".73" stop-color="#b44875"/><stop offset="1" stop-color="#ff975b"/></linearGradient>
