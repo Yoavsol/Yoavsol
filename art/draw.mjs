@@ -153,8 +153,8 @@ ${css}}</style><g fill="${mint}">${shapes}</g>`;
   rect(421,132,19,8,ink);rect(424,130,13,2,ink);rect(423,132,15,6,'#df9f87');rect(425,131,11,4,cream);rect(430,131,1,3,'#96647a');
   pixelText(21,49,4,'Yoav Solar','#73395a');pixelText(21,46,4,'Yoav Solar',cream);
   rect(253,70,13,4,coral);
-  label(22,96,10.2,lilac,'Computer Science @ Tel Aviv University',-.2);
-  const hero=svg(480,150,'Yoav Solar · Computer Science at Tel Aviv University · Conway’s Game of Life on a vintage computer');
+  label(22,96,10.2,lilac,'Computer Science @ TAU',-.2);
+  const hero=svg(480,150,'Yoav Solar · Computer Science at TAU · Conway’s Game of Life on a vintage computer');
 
   function project(plant){
     const accent=plant?mint:'#ffb47a';
