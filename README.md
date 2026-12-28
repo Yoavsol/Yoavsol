@@ -8,8 +8,8 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/Yoavsol/GREEN_THUMB"><img width="30%" src="art/green.svg" alt="Green Thumb — Know what your plants need. Get reminded when care is due. Android, Java, Firebase and Gemini."></a>
-  <a href="https://github.com/Yoavsol/zoomrec"><img width="30%" src="art/zoom.svg" alt="zoomrec — Record Zoom with one command. Keep working on your Mac. Python and OBS."></a>
+  <a href="https://github.com/Yoavsol/GREEN_THUMB"><img width="49%" src="art/green.svg" alt="Green Thumb — Know what your plants need. Get reminded when care is due. Android, Java, Firebase and Gemini."></a>
+  <a href="https://github.com/Yoavsol/zoomrec"><img width="49%" src="art/zoom.svg" alt="zoomrec — Record Zoom with one command. Keep working on your Mac. Python and OBS."></a>
 </p>
 
 <p align="center">
